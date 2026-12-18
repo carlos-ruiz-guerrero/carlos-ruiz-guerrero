@@ -9,10 +9,10 @@ I acquired my data analysis and machine learning foundation at **Ironhack’s Da
 Business Intelligence report automation · Data analysis · Machine learning · Digital transformation
 
 ### Featured Educational Projects
-- [Customer Segmentation – Online Retail Clustering](link)
-- [Campaign Response Prediction](link)
-- [Credit Default Prediction](link)
-- [Product Intelligence Platform](link)
+- [Customer Segmentation – Online Retail Clustering][https://github.com/carlos-ruiz-guerrero/online-retail-updated-version-november]
+- [Campaign Response Prediction][https://github.com/carlos-ruiz-guerrero/marketing-campaign-response-prediction]
+- [Credit Default Prediction][https://github.com/carlos-ruiz-guerrero/credit-card-default-risk]
+- [Product Intelligence Platform][(https://github.com/carlos-ruiz-guerrero/product-intelligence-platform]
 
 ### Tech Stack
 `Python` `pandas` `scikit-learn` `FastAPI` `Streamlit` `SQL` `Looker Studio` `JavaScript` `AWS`
