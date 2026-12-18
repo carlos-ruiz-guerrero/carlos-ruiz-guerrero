@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Carlos Ruiz Guerrero
 
-<!--
-**carlos-ruiz-guerrero/carlos-ruiz-guerrero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Data Analyst** | Building Data Science skills through educational projects
 
-Here are some ideas to get you started:
+I work on Business Intelligence, KPI frameworks, data quality, and report automation in the defence & aerospace sector.  
+I acquired my data analysis and machine learning foundation at **Ironhack’s Data Science Bootcamp**, and I continue practicing through independent educational projects using public datasets.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Open to collaboration
+Business Intelligence report automation · Data analysis · Machine learning · Digital transformation
+
+### Featured Educational Projects
+- [Customer Segmentation – Online Retail Clustering](link)
+- [Campaign Response Prediction](link)
+- [Credit Default Prediction](link)
+- [Product Intelligence Platform](link)
+
+### Tech Stack
+`Python` `pandas` `scikit-learn` `FastAPI` `Streamlit` `SQL` `Looker Studio` `JavaScript` `AWS`
